@@ -35,10 +35,10 @@ public class NoirConnectionService extends ConnectionService {
     }
 
     @Override
-    public Connection onCreateOutgoingConnectionFailed(
+    public void onCreateOutgoingConnectionFailed(
             PhoneAccountHandle connectionManagerPhoneAccount,
             ConnectionRequest request) {
-        return super.onCreateOutgoingConnectionFailed(connectionManagerPhoneAccount, request);
+        super.onCreateOutgoingConnectionFailed(connectionManagerPhoneAccount, request);
     }
 
     @Override
